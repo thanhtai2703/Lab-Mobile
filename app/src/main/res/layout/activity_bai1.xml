@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#ADD8E6">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="In số chia hết cho 7 nhưng không chia hết cho 5"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="32dp"
+        android:textColor="#000000"/>
+
+    <Button
+        android:id="@+id/btnShowNumbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hiển thị kết quả"
+        android:textSize="16sp"
+        android:backgroundTint="#87469ADF"
+        android:layout_marginBottom="24dp"
+        style="@style/Widget.MaterialComponents.Button"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <TextView
+            android:id="@+id/tvContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:background="@drawable/edittext_background"
+            android:textColor="#000000"/>
+    </ScrollView>
+</LinearLayout>

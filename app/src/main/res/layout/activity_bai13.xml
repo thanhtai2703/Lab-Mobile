@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#ADD8E6">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Xử lý mảng số"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="24dp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nhập số lượng phần tử (N):"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"
+            android:textColor="#000000"/>
+
+        <EditText
+            android:id="@+id/etArraySize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhập số nguyên dương"
+            android:inputType="number"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edittext_background"/>
+
+        <Button
+            android:id="@+id/btnCreateArray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tạo mảng"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"
+            style="@style/Widget.MaterialComponents.Button"/>
+
+        <LinearLayout
+            android:id="@+id/layoutArrayElements"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nhập các phần tử của mảng (cách nhau bởi dấu cách):"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:textColor="#000000"/>
+
+            <EditText
+                android:id="@+id/etArrayElements"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ví dụ: 5 2 8 1 9 3"
+                android:inputType="text"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"/>
+
+            <Button
+                android:id="@+id/btnProcess"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Xử lý mảng"
+                android:textSize="16sp"
+                android:layout_marginBottom="24dp"
+                style="@style/Widget.MaterialComponents.Button"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kết quả:"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:id="@+id/tvMaxResults"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="#F5F5F5"
+                android:text=""
+                android:textColor="#666666"/>
+
+            <TextView
+                android:id="@+id/tvSortResults"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="#F5F5F5"
+                android:text=""
+                android:textColor="#666666"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nhập số cần chèn:"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:textColor="#000000"/>
+
+            <EditText
+                android:id="@+id/etInsertNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nhập số nguyên"
+                android:inputType="numberSigned"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"/>
+
+            <Button
+                android:id="@+id/btnInsert"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chèn số vào mảng đã sắp xếp"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"
+                style="@style/Widget.MaterialComponents.Button"/>
+
+            <TextView
+                android:id="@+id/tvInsertResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
+                android:background="#F5F5F5"
+                android:text=""
+                android:textColor="#666666"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
